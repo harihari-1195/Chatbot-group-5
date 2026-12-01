@@ -13,20 +13,21 @@ from pathlib import Path
 import streamlit as st
 from google import genai
 
-# ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "StrideFit"
-TEN_BOT = "Stridey"
+# ============================ CÀI ĐẶT ============================
+TEN_CONG_TY = "Haidilao"
+TEN_BOT = "Xiao Lao Lao"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Stridey, trợ lý AI của StrideFit. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Chào bạn, mình là Xiao Lao Lao, trợ lý AI của Haidilao. Mình giải đáp tất cả các thắc mắc của nhân viên về thông tin combo HAIDILAO Z-FEAST BUFFET và hỗ trợ nghiệp vụ nội bộ"
 CAU_HOI_GOI_Y = [
-    "Mình có bao lâu để trả hàng?",
-    "Phí giao hàng bao nhiêu?",
-    "Đổi size có mất phí không?",
+    "Giá và điều kiện áp dụng combo Z-Feast Buffet?",
+    "Combo gồm những món ăn và quyền lợi gì?",
+    "Quy trình phục vụ và 16 điều không bỏ qua sảnh trước?",
+    "Lập nháp kế hoạch quảng cáo combo theo ngân sách",
 ]
-GOI_Y_O_NHAP = "Nhắn tin"
-HOTLINE = "1900 0000"
-MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
-LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
+GOI_Y_O_NHAP = "Hỏi về combo Z-Feast Buffet, SOP hoặc nhập brief quảng cáo..."
+HOTLINE = "024 3350 2929"
+MAU_CHU_DAO = "#D71920"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
+LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; 
 # =====================================================================================
 
 MODEL_MAC_DINH = "gemini-4-hydrogen"  # model trong hướng dẫn nhanh của Google, có gói miễn phí
