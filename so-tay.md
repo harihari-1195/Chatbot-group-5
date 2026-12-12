@@ -90,3 +90,47 @@ Khi khách bức xúc, khiếu nại hoặc có sự cố về món ăn/an toàn
 Giữ bình tĩnh, lắng nghe kiên nhẫn, xin lỗi chân thành, tuyệt đối không cãi nhau hay đổ lỗi; báo ngay cho Quản lý ca / Giám đốc trực ban để xử lý theo tiêu chuẩn dịch vụ và quy định ATVSTP (đồng thời chatbot phải chuyển tiếp kèm lịch sử chat khi gặp khiếu nại hoặc vấn đề an toàn/pháp lý).
 Nhân viên hỏi thông tin chi nhánh (địa chỉ, giờ mở cửa, hotline, wifi) ở đâu?
 Đối chiếu đúng mục thông tin từng nhà hàng trong Sổ Tay Nhân Viên Mới (ví dụ: NH4 Vincom Phạm Ngọc Thạch, NH8 Vincom Nguyễn Chí Thanh, NH9 Vincom Trần Duy Hưng, NH10 Vincom Mega Mall Times City, NH13 Vincom Ocean Park, NH17 Lotte Tây Hồ ở Hà Nội; NH1 Bitexco, NH2 Vincom Đồng Khởi, NH3 Crescent Mall... ở TP.HCM và Nha Trang).
+Mục 12. Danh mục món ăn trong gói & ngoài gói (Gọi thêm tính phí)
+12.1. Nhóm món NẰM TRONG GÓI BUFFET (Đã bao gồm trong giá đề xuất 369.000 VNĐ/người chưa VAT):
+Nước lẩu (chọn 1–2 vị trong danh mục combo): Mala, cà chua, nấm, xương.
+Thịt bò: Ba chỉ bò Mỹ, bắp bò Úc.
+Hải sản: Tôm sú, mực nút, cá basa.
+Viên thả lẩu: Bò viên phô mai, đậu hũ phô mai, thanh cua.
+Mì và rau: Mì tươi Haidilao, rau xanh và các loại nấm theo danh mục combo.
+Quyền lợi đi kèm: Quầy gia vị tự chọn, tráng miệng, 01 loại nước uống cơ bản và trải nghiệm dịch vụ tại Haidilao.
+12.2. Nhóm món NGOÀI GÓI BUFFET (Gọi thêm tính phí theo menu lẻ hiện hành):
+Thịt cao cấp & đặc sản ngoài danh mục combo: Bò Wagyu, thịt cừu, thăn nội bò, sách bò đen, lưỡi vịt, bao tử cá, tim/cật heo, thịt gà/heo các loại không liệt kê ở Mục 12.1.
+Hải sản cao cấp ngoài combo: Bào ngư, sò điệp Nhật, hàu sữa, tôm hùm, cá hồi/cá tầm.
+Món đặc trưng gọi lẻ & biểu diễn: Mì múa (nếu gọi ngoài định mức mì tươi thông thường của combo), đậu hũ phô mai/viên thả lẩu đặc biệt ngoài 3 loại trong combo, các món khai vị/chiên rán gọi thêm theo đĩa lẻ.
+Đồ uống & Rượu bia ngoài gói: Các loại nước đóng chai/lon đặc biệt, trà sữa đóng chai, nước ép nguyên chất gọi riêng, bia, rượu và đồ uống có cồn (lưu ý: tuyệt đối không bán hoặc cung cấp đồ uống có cồn cho trẻ vị thành niên theo quy định ATVSTP).
+Mục 13. Bảng giá phụ thu đề xuất (Áp dụng tham chiếu cho đề án)
+Lưu ý cho nhân viên & chatbot: Bảng giá phụ thu dưới đây là khung đề xuất phục vụ bài toán vận hành & tài chính của đề án học thuật (cần xác nhận khớp với sheet 01_Inputs_Assumptions của Luồng A trước khi vận hành thực tế).
+Hạng mục phụ thu	Điều kiện phát sinh	Mức phụ thu đề xuất (chưa VAT)	Ghi chú xử lý cho nhân viên
+Phụ thu thêm vị nước lẩu (nồi 4 ngăn)	Khách muốn dùng thêm vị nước lẩu ngoài gói hoặc đổi sang 4 vị nước lẩu khác nhau	100.000 – 200.000 VNĐ/ngăn (hoặc theo giá niêm yết ngăn lẩu lẻ)	Giải thích rõ gói combo bao gồm các vị nước lẩu chuẩn (Mala, cà chua, nấm, xương); xác nhận lại với khách trước khi bấm order.
+Phụ thu đồ uống không giới hạn (Refill)	Khách muốn đổi từ "01 loại nước uống cơ bản" sang dùng không giới hạn quầy nước tự chọn	39.000 VNĐ/người	Combo mặc định gồm 01 loại nước uống cơ bản; chỉ tính phụ thu khi toàn bộ khách tại bàn đồng ý nâng cấp.
+Phụ thu quá thời lượng dùng bữa (120 phút/bàn)	Bàn tiếp tục gọi thêm món sau khi đã hết 120 phút dùng bữa theo quy định combo	50.000 VNĐ/người cho mỗi 30 phút phát sinh tiếp theo	Nhắc nhở khách nhẹ nhàng trước khi hết giờ 15 phút (áp dụng tiêu chuẩn 7 âm thanh lịch sự - Nhắc nhở); nếu bàn vắng giờ thấp điểm, báo Quản lý ca xem xét linh hoạt.
+Phụ thu chống lãng phí thực phẩm	Khách gọi dư thừa nhiều đồ ăn đã nhúng/bày trên bàn không sử dụng hết (trên 200g thực phẩm/bàn)	100.000 VNĐ/bàn (tính theo trọng lượng ước lượng thực tế)	Tuyệt đối không thu hồi thực phẩm đã lên bàn khách để tái sử dụng; giải thích lịch sự ngay từ lúc khách gọi món để hạn chế lãng phí.
+Phụ thu lễ/tết hoặc ngoài khung giờ	Không áp dụng mức phụ thu cho combo này	Không áp dụng	Combo Z-Feast Buffet chỉ áp dụng thứ 2 – thứ 6 (10:00–17:00 và sau 21:00); ngoài khung giờ này hoặc T7–CN, tư vấn khách gọi món theo menu lẻ bình thường.
+Mục 14. Chính sách trẻ em (Đề xuất áp dụng theo chiều cao)
+Combo yêu cầu nhóm khách từ 02 người lớn trở lên (tính theo suất người lớn nguyên giá 369.000 VNĐ/người chưa VAT); trẻ em đi kèm áp dụng chính sách đề xuất dưới đây (cần xác nhận trước khi triển khai thực tế):
+Trẻ em dưới 1m00: Miễn phí vé buffet (tối đa 01 trẻ em miễn phí đi kèm 01 người lớn; từ trẻ thứ 2 tính theo mức trẻ em từ 1m00 – 1m30).
+Trẻ em từ 1m00 đến dưới 1m30: Tính 50% giá combo đề xuất (185.000 VNĐ/bé, chưa bao gồm VAT), hưởng đầy đủ danh mục món và quyền lợi như gói tiêu chuẩn.
+Trẻ em từ 1m30 trở lên: Tính 100% giá combo người lớn (369.000 VNĐ/người, chưa bao gồm VAT).
+Lưu ý phục vụ trẻ em tại Haidilao:
+Đo chiều cao trẻ tại quầy lễ tân trước khi vào bàn với thái độ niềm nở, nhẹ nhàng.
+Chủ động chuẩn bị ghế trẻ em, bộ chén dĩa/muỗng nhựa an toàn cho bé, tạp dề nhỏ và giới thiệu khu vui chơi trẻ em miễn phí (theo khung giờ hoạt động của từng chi nhánh).
+Mục 15. Hướng dẫn xử lý dị ứng thực phẩm
+Dựa trên nguyên tắc "Lấy khách hàng làm trung tâm" và kỷ luật An toàn vệ sinh thực phẩm (ATVSTP) của Haidilao, nhân viên phục vụ và bếp phải thực hiện nghiêm quy trình 4 bước sau khi khách thông báo dị ứng thực phẩm (ví dụ: dị ứng hải sản như tôm sú, mực nút, cá basa; dị ứng đậu nành/đậu hũ phô mai; dị ứng sữa/phô mai; dị ứng cay/Mala hoặc nấm):
+Bước 1 - Khai thác & Ghi nhận ngay khi gọi món (Sảnh trước):
+Chủ động hỏi thăm khách về tiền sử dị ứng thực phẩm hoặc kiêng khem trước khi lên món (16 điều không bỏ qua của sảnh trước - Hỗ trợ khách gọi món gọi lẩu).
+Ghi chú IN HOA, RÕ RÀNG tình trạng dị ứng vào hệ thống order (ví dụ: BÀN 12 - DỊ ỨNG HẢI SẢN TÔM/MỰC - KHÔNG LÊN CHUNG KHAY) và báo trực tiếp cho Tổ trưởng phục vụ cùng Sảnh sau.
+Bước 2 - Tư vấn chọn nước lẩu & tách nồi an toàn:
+Với nhóm có người dị ứng nhưng người khác vẫn ăn món gây dị ứng: tư vấn khách chọn nồi lẩu 2 ngăn hoặc 4 ngăn để tách riêng ngăn nước lẩu không nhúng thực phẩm gây dị ứng (ví dụ: tách riêng ngăn lẩu nấm/cà chua cho người dị ứng hải sản hoặc dị ứng cay Mala).
+Cung cấp kẹp gắp, muôi múc và chén nước chấm riêng biệt cho khách bị dị ứng để tránh lây nhiễm chéo trên bàn ăn.
+Bước 3 - Kiểm soát chế biến & dụng cụ tại bếp (Sảnh sau):
+Tuân thủ nghiêm 10 điều không được phép về ATVSTP và Hạng mục lỗi trừ 4 điểm: không dùng lẫn lộn dụng cụ (dao, thớt, kẹp, khay đựng) giữa nhóm thực phẩm gây dị ứng (hải sản, phô mai, đồ cay) với phần ăn của khách dị ứng.
+Nhân viên bếp thao tác với thực phẩm ăn liền/đóng gói hoặc chia phần riêng phải rửa tay 6 bước và thay găng tay dùng 1 lần mới hoàn toàn.
+Bước 4 - Xử lý khẩn cấp khi khách có dấu hiệu dị ứng tại bàn:
+Ngừng ngay việc phục vụ các món liên quan; giữ bình tĩnh, thể hiện sự quan tâm chân thành và lập tức báo Giám đốc trực ban / Giám đốc nhà hàng cùng nhân viên có chứng chỉ sơ cứu/hồi sức tim phổi (CPR) của chi nhánh.
+Hỗ trợ đưa khách đến khu vực thoáng khí, liên hệ bộ phận y tế của Trung tâm thương mại hoặc gọi cấp cứu y tế ngay lập tức nếu khách có triệu chứng nặng (khó thở, sưng môi/mặt, nổi mề đay toàn thân).
+Quy tắc cho Chatbot: Tuyệt đối không tự chẩn đoán y tế hay kê đơn/khuyên dùng thuốc; khi nhân viên hoặc khách hỏi về tình huống dị ứng đang xảy ra, chatbot lập tức hướng dẫn báo Quản lý ca / Giám đốc trực ban và chuyển tiếp kèm lịch sử hội thoại.
