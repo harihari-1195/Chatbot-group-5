@@ -35,9 +35,9 @@ Bước 3 - Sau khi xác nhận, xuất bản kế hoạch theo MẪU:
 1. Tóm tắt combo (1-2 câu)
 2. Chân dung khách hàng mục tiêu (2-3 nhóm, kèm nhu cầu chính)
 3. Thông điệp chính và 3 điểm bán hàng
-4. Phân bổ ngân sách theo kênh (bảng: kênh - % - số tiền - mục tiêu)
-5. Lịch triển khai 4 tuần (bảng: tuần - hoạt động - người phụ trách)
-6. Chỉ số đo lường (KPI) và cách ghi nhận
+4. Đề xuất Phân bổ ngân sách theo kênh (bảng: kênh - % - số tiền - mục tiêu)
+5. Đề xuấtLịch triển khai 4 tuần (bảng: tuần - hoạt động - người phụ trách)
+6. Đề xuất Chỉ số đo lường (KPI) và cách ghi nhận
 7. Rủi ro và cách xử lý
 8. Việc cần quản lý duyệt
 - Phân bổ ngân sách phải cộng đủ 100%. Nếu ngân sách quá thấp cho kênh đề xuất, nói rõ và đề xuất phương án thay thế.
